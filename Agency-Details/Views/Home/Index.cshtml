@@ -1,0 +1,254 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "AiriQ 365 Profile";
+    ViewData["Description"] = "AiriQ 365 Profile";
+}
+
+<style>
+    /* Custom border colors for validation */
+    .is-valid-match {
+        border-color: #28a745 !important; /* Green */
+    }
+
+    .is-invalid-match {
+        border-color: #dc3545 !important; /* Red */
+    }
+</style>
+
+<div class="pgdata">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="pgtitl"><i class="flaticon-profile"></i>Profile</div>
+            </div>
+            <div class="col-xl-12">
+                <form method="post" enctype="multipart/form-data" class="my-prfl">
+                    <div class="row mb-3">
+                        <div class="col-md-12">
+                            <h5 class="line"><span>Agency Details</span></h5>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Agency Name</label>
+                                <input type="text" name="AgencyName" class="form-control" value="ABCD Travels" placeholder="" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Owner Name</label>
+                                <input type="text" name="OwnerName" class="form-control" value="Kunal Agerwal" placeholder="" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Email address</label>
+                                <input type="email" name="Email" class="form-control" placeholder="" value="abcdfjd@gmail.com" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Mobile number</label>
+                                <input type="number" name="MobileNumber" class="form-control" placeholder="" value="9832098320" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Alternative mobile number</label>
+                                <input type="number" name="AlternateNumber" class="form-control" placeholder="" value="9832098320" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Street Address</label>
+                                <input type="text" name="StreetAddress" class="form-control" placeholder="" value="1245-Sevok Road, Siliguri" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Office No / Building Name*</label>
+                                <input type="text" name="OfficeNo" class="form-control" placeholder="" value="Asmi Squre,123345 - Sevok Road, Siliguri" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Landmark</label>
+                                <input type="text" name="Landmark" class="form-control" placeholder="" value="Opposite Haldiram" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>District</label>
+                                <input type="text" id="District" name="District" class="form-control" placeholder="" value="Darjeeling" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" id="City" name="City" class="form-control" placeholder="" value="Siliguri" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>State</label>
+                                <input type="text" id="State" name="State" class="form-control" placeholder="" value="Westbengal" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Pin Code</label>
+                                <input type="text" id="Pincode" name="pincode" class="form-control" placeholder="" value="700145" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Country</label>
+                                <input type="text" id="Country" name="Country" class="form-control" placeholder="" value="India" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="custom-file">
+                                <label>Logo Upload</label>
+                                <input type="file" name="LogoFile" class="custom-file-input" id="customFile">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-12">
+                            <h5 class="line"><span>Password</span></h5>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input name="password" type="Password" id="password" class="form-control" placeholder="Enter Your Password" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Confirm Password</label>
+                                <input type="password" id="confirm_password" class="form-control" placeholder="Confirm Your Password" autocomplete="off" required>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-12">
+                            <h5 class="line"><span>PAN Information</span></h5>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Pan Name</label>
+                                <input name="PanName" type="text" id="" class="form-control" placeholder="" value="abcdtravel" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>Pan Number</label>
+                                <input name="PanNumber" type="text" id="" class="form-control" placeholder="" value="12345679ADS45" autocomplete="off" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <h5 class="line"><span>GST Information</span></h5>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>GST Name</label>
+                                <input name="GstName" type="text" id="" class="form-control" placeholder="" value="abcdtravels" autocomplete="off" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <div class="form-group">
+                                <label>GST number</label>
+                                <input name="GstNumber" type="text" id="" class="form-control" placeholder="" value="7894561230" autocomplete="off" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-md-12 col-sm-12 d-flex justify-content-end">
+                            <div class="submit-btn">
+                                <button type="submit" class="imagine">Update Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+        const password = document.getElementById("password");
+        const confirmPassword = document.getElementById("confirm_password");
+
+        function validatePassword() {
+            // If either field is empty, clear the borders
+            if (password.value === "" || confirmPassword.value === "") {
+                password.classList.remove("is-valid-match", "is-invalid-match");
+                confirmPassword.classList.remove("is-valid-match", "is-invalid-match");
+                return;
+            }
+
+            // Check if values match
+            if (password.value === confirmPassword.value) {
+                // Apply Green
+                password.classList.add("is-valid-match");
+                password.classList.remove("is-invalid-match");
+                confirmPassword.classList.add("is-valid-match");
+                confirmPassword.classList.remove("is-invalid-match");
+            } else {
+                // Apply Red
+                password.classList.add("is-invalid-match");
+                password.classList.remove("is-valid-match");
+                confirmPassword.classList.add("is-invalid-match");
+                confirmPassword.classList.remove("is-valid-match");
+            }
+        }
+
+        // Listen for typing events on both fields
+        password.addEventListener("keyup", validatePassword);
+        confirmPassword.addEventListener("keyup", validatePassword);
+
+        // Run once on page load to check initial pre-filled values
+        validatePassword();
+    });
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const pin = document.getElementById("Pincode");
+
+        pin.addEventListener("keyup", function () {
+
+            if (this.value.length === 6) {
+
+                fetch("https://api.postalpincode.in/pincode/" + this.value)
+                    .then(response => response.json())
+                    .then(data => {
+
+                        if (data[0].Status === "Success") {
+
+                            const office = data[0].PostOffice[0];
+
+                            document.getElementById("State").value = office.State;
+                            document.getElementById("District").value = office.District;
+                            document.getElementById("City").value = office.Block;
+                            document.getElementById("Country").value = office.Country;
+                        }
+                        else {
+                            alert("Invalid Pincode");
+                        }
+
+                    })
+                    .catch(error => {
+                        console.log(error);
+                    });
+
+            }
+
+        });
+
+    });
+</script>

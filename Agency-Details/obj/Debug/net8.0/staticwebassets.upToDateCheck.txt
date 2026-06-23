@@ -1,0 +1,66 @@
+wwwroot\css\air-alndr.css
+wwwroot\css\b2b - Copy.css
+wwwroot\css\b2b.css
+wwwroot\css\b2b2.css
+wwwroot\css\b2b20.css
+wwwroot\css\b2b200.css
+wwwroot\css\boxicons.min.css
+wwwroot\css\dataTables.bootstrap4.min - Copy.css
+wwwroot\css\dataTables.bootstrap4.min.css
+wwwroot\css\responsive.dataTables.min.css
+wwwroot\css\theme.css
+wwwroot\favicon.ico
+wwwroot\font\flaticon.css
+wwwroot\font\flaticon.eot
+wwwroot\font\flaticon.html
+wwwroot\font\flaticon.scss
+wwwroot\font\flaticon.svg
+wwwroot\font\flaticon.ttf
+wwwroot\font\flaticon.woff
+wwwroot\font\flaticon.woff2
+wwwroot\img\bank1.png
+wwwroot\img\bank2.png
+wwwroot\img\bank3.png
+wwwroot\img\bank4.png
+wwwroot\img\bank5.png
+wwwroot\img\bg-gray - Copy (2).png
+wwwroot\img\bg-gray - Copy.png
+wwwroot\img\bg-gray.png
+wwwroot\img\bg-gray1.png
+wwwroot\img\bg-gray2 - Copy.png
+wwwroot\img\bg-gray2.png
+wwwroot\img\bg-gray3.png
+wwwroot\img\cashfree.png
+wwwroot\img\favicon.png
+wwwroot\img\iata.png
+wwwroot\img\icons\airasia.png
+wwwroot\img\icons\airindia.png
+wwwroot\img\icons\download.png
+wwwroot\img\icons\goair.png
+wwwroot\img\icons\indigo.png
+wwwroot\img\icons\jetairways.png
+wwwroot\img\icons\minus.png
+wwwroot\img\icons\plus.png
+wwwroot\img\icons\print.png
+wwwroot\img\icons\spicejet.png
+wwwroot\img\icons\vistara.png
+wwwroot\img\logo.png
+wwwroot\img\logo2.png
+wwwroot\img\meals.png
+wwwroot\img\PNR.jpg
+wwwroot\img\thank-you - Copy (2).gif
+wwwroot\img\thank-you - Copy.gif
+wwwroot\img\thank-you.gif
+wwwroot\js\bootstrap.min.js
+wwwroot\js\dataTables.bootstrap4.min.js
+wwwroot\js\dataTables.responsive.min.js
+wwwroot\js\datepicker.js
+wwwroot\js\jquery.dataTables.min.js
+wwwroot\js\jquery.min.js
+wwwroot\js\plugin.js
+wwwroot\js\popper.min.js
+wwwroot\js\rangeSlider.js
+wwwroot\serverImages\1c2f06e1-0dc4-4714-bd1d-fe19da2ac863.jpg
+wwwroot\serverImages\48db1d25-6535-412e-af20-f14755936100.jpg
+wwwroot\serverImages\7b013fcc-d309-42ba-8cc4-f2738e4ebb3c.jpg
+wwwroot\serverImages\deba2759-fa1e-4af7-9566-26b46c8fcd3d.jpg

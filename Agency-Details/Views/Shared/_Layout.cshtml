@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Agency_Details</title>
+    <meta name="description" content="@ViewData["Title"]">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="airiQ 365">
+    <link rel="stylesheet" href="~/css/theme.css" />
+    <link rel="stylesheet" href="~/font/flaticon.css" />
+    <link rel="stylesheet" href="~/css/b2b.css" />
+
+</head>
+<body style="background:#f9f9f9;">
+
+    <partial name="navbar"/>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <partial name="footer" />
+
+    <script src="~/js/jquery.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/js/popper.min.js"></script>
+    <script src="~/js/datepicker.js"></script>
+    <script src="~/js/plugin.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
